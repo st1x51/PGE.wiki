@@ -1,7 +1,7 @@
 [pge](https://github.com/st1x51/PGE/wiki/pge)  
 Core functions that are used by the program that don’t belong to any specific module.
 
-pge.controls
+[pge.controls](https://github.com/st1x51/PGE/wiki/pge.controls)  
 Handling button input.
 
 pge.dir
