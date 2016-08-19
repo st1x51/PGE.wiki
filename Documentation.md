@@ -7,7 +7,7 @@ Handling button input.
 [pge.dir](https://github.com/st1x51/PGE/wiki/pge.dir)  
 Directory access and file system operations that deal with directories.
 
-[pge.file](https://github.com/st1x51/PGE/wiki/pge.file)
+[pge.file](https://github.com/st1x51/PGE/wiki/pge.file)  
 File access and file system operations that deal with files.
 
 [pge.font](https://github.com/st1x51/PGE/wiki/pge.font)  
